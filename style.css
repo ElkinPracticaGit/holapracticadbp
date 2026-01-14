@@ -1,0 +1,21 @@
+.principal {
+    display: flex;
+    grid-column: auto;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.penesote {
+    margin: auto;
+    padding: 20;
+    background-color:brown;
+    color: aqua;
+    text-align: center;
+}
+
+.roger {
+    margin: auto;
+    background-color: blue;
+    text-align: center;
+    color: blueviolet;
+}
